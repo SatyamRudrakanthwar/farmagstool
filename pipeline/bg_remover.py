@@ -3,6 +3,7 @@ import numpy as np
 import os
 from PIL import Image # Added for the wrapper
 
+#bg remover is working well
 # --- CONFIGURATION PARAMETERS ---
 CONFIG = {
     "RESIZE_DIM": (600, 600),
